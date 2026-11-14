@@ -252,7 +252,7 @@ GameObject:
   - component: {fileID: 364990360}
   - component: {fileID: 364990359}
   - component: {fileID: 364990358}
-  - component: {fileID: 364990357}
+  - component: {fileID: 364990362}
   m_Layer: 8
   m_Name: Cube
   m_TagString: Untagged
@@ -260,19 +260,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &364990357
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 364990356}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f81c678ecea8de54d92d916ca0d78371, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  PenaltyOnObstacle: 5
 --- !u!65 &364990358
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -359,6 +346,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &364990362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 364990356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d22ae926ba465ba28e93ed745d2262, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PenaltyOnObstacle: 5
 --- !u!1 &866920014
 GameObject:
   m_ObjectHideFlags: 0
@@ -371,7 +371,7 @@ GameObject:
   - component: {fileID: 866920018}
   - component: {fileID: 866920017}
   - component: {fileID: 866920016}
-  - component: {fileID: 866920015}
+  - component: {fileID: 866920020}
   m_Layer: 8
   m_Name: Cube
   m_TagString: Untagged
@@ -379,19 +379,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &866920015
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 866920014}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f81c678ecea8de54d92d916ca0d78371, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  PenaltyOnObstacle: 5
 --- !u!65 &866920016
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -478,6 +465,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+--- !u!114 &866920020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 866920014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d22ae926ba465ba28e93ed745d2262, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PenaltyOnObstacle: 5
 --- !u!1 &879271833
 GameObject:
   m_ObjectHideFlags: 0
@@ -487,7 +487,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 879271835}
-  - component: {fileID: 879271834}
+  - component: {fileID: 879271836}
   m_Layer: 0
   m_Name: Spawner
   m_TagString: Untagged
@@ -495,20 +495,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &879271834
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 879271833}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8b9af1097417a4ccb840de9788fb0efb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  mAgentPrefab: {fileID: 3395216722147679492, guid: 65b9b20a453255640bd9892c8a5d0f7b,
-    type: 3}
 --- !u!4 &879271835
 Transform:
   m_ObjectHideFlags: 0
@@ -524,6 +510,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &879271836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 879271833}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 455a2a3992d748649b680501dbea9b3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mAgentPrefab: {fileID: 3395216722147679492, guid: 65b9b20a453255640bd9892c8a5d0f7b,
+    type: 3}
 --- !u!1 &912047027
 GameObject:
   m_ObjectHideFlags: 0
@@ -536,7 +536,7 @@ GameObject:
   - component: {fileID: 912047031}
   - component: {fileID: 912047030}
   - component: {fileID: 912047029}
-  - component: {fileID: 912047028}
+  - component: {fileID: 912047033}
   m_Layer: 8
   m_Name: Cube
   m_TagString: Untagged
@@ -544,19 +544,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &912047028
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 912047027}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f81c678ecea8de54d92d916ca0d78371, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  PenaltyOnObstacle: 5
 --- !u!65 &912047029
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -643,6 +630,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+--- !u!114 &912047033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 912047027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d22ae926ba465ba28e93ed745d2262, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PenaltyOnObstacle: 5
 --- !u!1 &1151575487
 GameObject:
   m_ObjectHideFlags: 0
@@ -655,7 +655,7 @@ GameObject:
   - component: {fileID: 1151575491}
   - component: {fileID: 1151575490}
   - component: {fileID: 1151575489}
-  - component: {fileID: 1151575488}
+  - component: {fileID: 1151575493}
   m_Layer: 8
   m_Name: Cube
   m_TagString: Untagged
@@ -663,19 +663,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1151575488
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1151575487}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f81c678ecea8de54d92d916ca0d78371, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  PenaltyOnObstacle: 5
 --- !u!65 &1151575489
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -762,6 +749,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1151575493
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1151575487}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d22ae926ba465ba28e93ed745d2262, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PenaltyOnObstacle: 5
 --- !u!1 &1308202811
 GameObject:
   m_ObjectHideFlags: 0
@@ -855,7 +855,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1308202811}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 52cc4e1021c7360448c301b1adf3395f, type: 3}
+  m_Script: {fileID: 11500000, guid: 436e1896e9da46559cebada3a86bc571, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &1354012928
@@ -870,7 +870,7 @@ GameObject:
   - component: {fileID: 1354012932}
   - component: {fileID: 1354012931}
   - component: {fileID: 1354012930}
-  - component: {fileID: 1354012929}
+  - component: {fileID: 1354012934}
   m_Layer: 8
   m_Name: Cube
   m_TagString: Untagged
@@ -878,19 +878,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1354012929
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1354012928}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f81c678ecea8de54d92d916ca0d78371, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  PenaltyOnObstacle: 5
 --- !u!65 &1354012930
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -977,6 +964,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1354012934
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1354012928}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d22ae926ba465ba28e93ed745d2262, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PenaltyOnObstacle: 5
 --- !u!1 &1403358375
 GameObject:
   m_ObjectHideFlags: 0
@@ -989,7 +989,7 @@ GameObject:
   - component: {fileID: 1403358379}
   - component: {fileID: 1403358378}
   - component: {fileID: 1403358377}
-  - component: {fileID: 1403358376}
+  - component: {fileID: 1403358381}
   m_Layer: 8
   m_Name: Cube
   m_TagString: Untagged
@@ -997,19 +997,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1403358376
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1403358375}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f81c678ecea8de54d92d916ca0d78371, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  PenaltyOnObstacle: 5
 --- !u!65 &1403358377
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1096,6 +1083,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1403358381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403358375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d22ae926ba465ba28e93ed745d2262, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PenaltyOnObstacle: 5
 --- !u!1 &1665789762
 GameObject:
   m_ObjectHideFlags: 0
@@ -1108,7 +1108,7 @@ GameObject:
   - component: {fileID: 1665789766}
   - component: {fileID: 1665789765}
   - component: {fileID: 1665789764}
-  - component: {fileID: 1665789763}
+  - component: {fileID: 1665789768}
   m_Layer: 8
   m_Name: Cube
   m_TagString: Untagged
@@ -1116,19 +1116,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1665789763
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1665789762}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f81c678ecea8de54d92d916ca0d78371, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  PenaltyOnObstacle: 5
 --- !u!65 &1665789764
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1215,6 +1202,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1665789768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1665789762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d22ae926ba465ba28e93ed745d2262, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PenaltyOnObstacle: 5
 --- !u!1 &1771165232
 GameObject:
   m_ObjectHideFlags: 0

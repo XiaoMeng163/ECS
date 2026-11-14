@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7991637852527512749}
   - component: {fileID: 1939507995829732591}
   - component: {fileID: 2644360239391118655}
-  - component: {fileID: 6419512515339589167}
+  - component: {fileID: 1251879053264929335}
   m_Layer: 0
   m_Name: Agent
   m_TagString: Untagged
@@ -110,7 +110,7 @@ CapsuleCollider:
   m_Height: 2
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &6419512515339589167
+--- !u!114 &1251879053264929335
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -119,7 +119,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 3395216722147679492}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f53931554fd7eb645949611ee360bc24, type: 3}
+  m_Script: {fileID: 11500000, guid: d381b7d9dfbc4aada6482c4c69cb8810, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   MaxSpeed: 5
@@ -127,9 +127,6 @@ MonoBehaviour:
   Height: 2
   TurnSpeed: 270
   StoppingDistance: 1
-  NextTargetTouchDistance: -1
-  ActivateAvoidance: 1
-  IgnoreAvoidanceWhenDestReached: 0
   HasIntitalDestination: 0
   InitialDestination: {x: 0, y: 0, z: 0}
 --- !u!1 &5963788827682602973
