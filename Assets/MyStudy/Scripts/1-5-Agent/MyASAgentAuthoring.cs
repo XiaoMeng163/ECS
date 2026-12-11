@@ -4,6 +4,9 @@ using Unity.Entities;
 using Unity.Mathematics;
 using UnityEngine;
 
+/// <summary>
+/// 挂在Agent身上的Authoring脚本，烘焙为MyASAgent组件
+/// </summary>
 public class MyASAgentAuthoring : MonoBehaviour
 {
     [Header("最大移动速度")]
