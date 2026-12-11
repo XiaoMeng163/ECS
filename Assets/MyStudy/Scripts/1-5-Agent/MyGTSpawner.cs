@@ -29,7 +29,6 @@ public class MyGTSpawner : MonoBehaviour
             Entity agentPrefabEntity = GetEntity(authoring.AgentPrefab, TransformUsageFlags.Dynamic);
 
             AddComponent(spawnerEntity, new MyAgentPrefabComponent { Value = agentPrefabEntity });
-
         }
     }
 }

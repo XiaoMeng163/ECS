@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using Unity.Entities;
+using Unity.Mathematics;
 using UnityEngine;
 
 public class MyASAgentAuthoring : MonoBehaviour
@@ -47,6 +48,22 @@ public class MyASAgentAuthoring : MonoBehaviour
             };
 
             AddComponent(entity, agent);
+
+            // 刚烘焙时还没有计算路径
+            AddComponent(entity, new MyAsPathFollower
+            {
+                PathAvailable = false,
+                TargetIndex = 0,
+                DestinationReached = false,
+            });
+
+            // 根据Inspector面板上的设置决定是否提交初始寻路请求
+            AddComponent(entity, new MyASPathfindingRequester
+            {
+                Destination = new float3(authoring.InitialDestination.x, authoring.InitialDestination.y, authoring.InitialDestination.z),
+                RequestEntity = Entity.Null,
+                RequestGiven = !authoring.HasInitialDestination
+            });
         }
     }
 

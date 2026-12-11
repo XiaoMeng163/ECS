@@ -30,6 +30,7 @@ public partial struct MySpawnerSystem : ISystem
     [BurstCompile]
     public void OnUpdate(ref SystemState state)
     {
+        // Allocator.Temp：最廉价的分配方式，当前帧结束自动释放
         var ecb = new EntityCommandBuffer(Unity.Collections.Allocator.Temp);
 
         //根据时间戳生成随机种子，保证每次运行结果不同
